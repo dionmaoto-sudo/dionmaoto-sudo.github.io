@@ -3,60 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bokang Maoto | Informatics Student &amp; Founder</title>
-  <meta name="description" content="Bokang Maoto – Diploma in Informatics (Extended) student at Tshwane University of Technology, AWS certified, and founder of the Missing Middle Movement.">
+  <title>Bokang Dion Maoto | Aspiring Systems Analyst</title>
+  <meta name="description" content="Bokang Dion Maoto – Diploma in Informatics (Extended) student at Tshwane University of Technology, AWS certified, founder of the Missing Middle Movement and aspiring Systems Analyst.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Black rain that falls harder as you scroll -->
+  <canvas id="rain" aria-hidden="true"></canvas>
   <div class="progress" id="progress"></div>
+
+  <!-- Cat that licks itself while you scroll -->
+  <div class="cat" id="cat" aria-hidden="true">
+    <svg viewBox="0 0 130 110" xmlns="http://www.w3.org/2000/svg">
+      <g class="c-tail">
+        <path d="M96 92 C122 92 126 62 110 56" fill="none" stroke="#aeb4bd" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="76" cy="80" rx="30" ry="24" fill="#aeb4bd"/>
+      <ellipse cx="56" cy="72" rx="18" ry="26" fill="#bcc2ca"/>
+      <rect x="46" y="86" width="9" height="20" rx="4.5" fill="#bcc2ca"/>
+      <rect x="60" y="90" width="9" height="16" rx="4.5" fill="#aeb4bd"/>
+      <rect x="84" y="98" width="22" height="8" rx="4" fill="#aeb4bd"/>
+      <!-- raised back leg -->
+      <g transform="rotate(-50 88 82)">
+        <ellipse cx="88" cy="62" rx="8" ry="20" fill="#9aa1ab"/>
+      </g>
+      <!-- head -->
+      <g class="c-head">
+        <polygon points="31,31 33,13 45,24" fill="#bcc2ca"/>
+        <polygon points="47,24 59,13 62,31" fill="#bcc2ca"/>
+        <circle cx="46" cy="40" r="17" fill="#bcc2ca"/>
+        <g class="eyes-open">
+          <circle cx="40" cy="39" r="2.4" fill="#22262b"/>
+          <circle cx="53" cy="39" r="2.4" fill="#22262b"/>
+        </g>
+        <g class="eyes-closed">
+          <path d="M37 40 q3 3 6 0" fill="none" stroke="#22262b" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M50 40 q3 3 6 0" fill="none" stroke="#22262b" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <polygon points="44,45 48,45 46,48" fill="#e58fa0"/>
+        <ellipse class="tongue" cx="52" cy="52" rx="3" ry="4" fill="#e58fa0"/>
+      </g>
+    </svg>
+  </div>
 
   <nav class="nav">
     <a href="#top" class="logo">BM</a>
     <ul>
-      <li><a href="#story">Story</a></li>
+      <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
-      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#goals">Goals</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- HERO -->
+  <!-- HOME -->
   <header class="hero" id="top">
     <div class="hero-photo">
-      <!-- Put your picture in the "images" folder and name it bokang.jpg -->
-      <img src="images/bokang.jpg" alt="Photo of Bokang Maoto"
+      <!-- Upload your picture to the same place as index.html and name it bokang.jpg -->
+      <img src="bokang.jpg" alt="Photo of Bokang Dion Maoto"
            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
       <div class="photo-fallback">BM</div>
     </div>
 
     <div class="hero-text">
       <p class="eyebrow">Hello, I'm</p>
-      <h1 class="split-name" id="heroName" aria-label="Bokang Maoto">Bokang Maoto</h1>
-      <p class="tagline">Informatics student, community builder, and proof that the odds can be beaten.</p>
+      <h1 class="split-name" id="heroName">Bokang Dion Maoto</h1>
+      <p class="tagline">Informatics student at TUT and aspiring Systems Analyst, driven by technology, problem-solving and proving the odds wrong.</p>
 
       <ul class="summary">
         <li><strong>Studying:</strong> Diploma in Informatics (Extended), Tshwane University of Technology</li>
-        <li><strong>First-year average:</strong> 84%</li>
+        <li><strong>Academic average:</strong> 84%</li>
         <li><strong>Certified:</strong> AWS certificate</li>
         <li><strong>Founder:</strong> Missing Middle Movement</li>
-        <li><strong>Interests:</strong> Technology and programming (currently Java)</li>
+        <li><strong>Goal:</strong> Systems Analyst</li>
       </ul>
 
-      <a href="#story" class="scroll-hint">Scroll to read my story &darr;</a>
+      <div class="btns">
+        <a href="#projects" class="btn primary">View my projects</a>
+        <a href="#contact" class="btn">Contact me</a>
+      </div>
     </div>
   </header>
 
   <main>
 
-    <!-- STORY -->
-    <section id="story" class="section">
-      <h2 class="split reveal-letters">My Story</h2>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="split reveal-letters">About Me</h2>
       <div class="card reveal">
-        <p>I matriculated in 2024 with an average of 60%. It was not the most impressive result, and for a long time I believed I was not destined for greatness.</p>
-        <p>After a gap year, I was accepted into the Tshwane University of Technology in 2026 to pursue a Diploma in Informatics (Extended). I decided to go against my own mind and prove that doubt wrong.</p>
-        <p>I did it without any funding, and finished my first year with an <strong>84% average</strong>.</p>
+        <p>I am a motivated, ambitious and academically driven student, currently studying a Diploma in Informatics (Extended) at the Tshwane University of Technology. I am passionate about programming, website development, information systems and solving real-world problems with technology.</p>
+        <p>I matriculated in 2024 with an average that did not reflect my potential, and for a while I believed I was not destined for greatness. I decided to go against my own mind. After a gap year I was accepted into TUT in 2026, and I finished my first year with an <strong>84% average</strong>, without any funding.</p>
+        <p>I am analytical, curious, a team player and a good communicator, and I am always willing to learn and improve.</p>
       </div>
     </section>
 
@@ -67,7 +108,7 @@
         <div class="t-item reveal">
           <span class="t-year">2024</span>
           <div class="card">
-            <h3>Matric</h3>
+            <h3>Matric, Bokamoso Senior Secondary School</h3>
             <p>Completed matric with an average of 60%.</p>
           </div>
         </div>
@@ -75,24 +116,83 @@
           <span class="t-year">2025</span>
           <div class="card">
             <h3>Gap Year</h3>
-            <p>A year of reflection and preparation before university.</p>
+            <p>A year of preparation before university.</p>
           </div>
         </div>
         <div class="t-item reveal">
           <span class="t-year">2026</span>
           <div class="card">
             <h3>Tshwane University of Technology</h3>
-            <p>Accepted into the Diploma in Informatics (Extended). Kept my marks in the high 70s and low 80s, finishing the year with an <strong>84% average</strong>.</p>
+            <p>Diploma in Informatics (Extended). Finished the year with an <strong>84% average</strong>.</p>
           </div>
         </div>
         <div class="t-item reveal">
           <span class="t-year">2027</span>
           <div class="card">
             <h3>Second Year</h3>
-            <p>Continuing my diploma and building towards finishing in record time.</p>
+            <p>Continuing my diploma, building skills and aiming to finish in 4 years.</p>
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="split reveal-letters">Skills</h2>
+      <div class="grid">
+        <article class="card reveal">
+          <h3>Programming</h3>
+          <div class="chips">
+            <span class="chip strong">Java <small>developing proficiency, 80%+</small></span>
+            <span class="chip">JavaScript <small>project exposure</small></span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <h3>Web Development</h3>
+          <div class="chips">
+            <span class="chip">HTML <small>learning</small></span>
+            <span class="chip">CSS <small>learning</small></span>
+            <span class="chip">Visual Studio Code</span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <h3>Computer Applications</h3>
+          <div class="chips">
+            <span class="chip strong">Microsoft Word</span>
+            <span class="chip strong">Microsoft Excel</span>
+            <span class="chip strong">Microsoft PowerPoint</span>
+          </div>
+        </article>
+        <article class="card reveal">
+          <h3>Personal Skills</h3>
+          <div class="chips">
+            <span class="chip">Problem-solving</span>
+            <span class="chip">Critical thinking</span>
+            <span class="chip">Communication</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Adaptability</span>
+            <span class="chip">Creativity</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="split reveal-letters">Projects</h2>
+      <article class="card reveal featured">
+        <span class="tag">Collaborative academic project</span>
+        <h3>Reselly Marketplace</h3>
+        <p>Reselly is an online marketplace concept that connects technology resellers with consumers. The idea came from seeing how many students struggle to afford the computers and equipment they need for their studies. The platform aims to make pre-owned technology more accessible and affordable, while creating income opportunities for resellers.</p>
+        <p><strong>My role:</strong> Researcher and Website Developer, working alongside other students.</p>
+        <p>The project explored secure login systems, user information protection, role-based access control and chatbot testing.</p>
+        <div class="chips">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Visual Studio Code</span>
+        </div>
+      </article>
     </section>
 
     <!-- ACHIEVEMENTS -->
@@ -101,13 +201,18 @@
       <div class="grid">
         <article class="card reveal">
           <div class="big">84%</div>
-          <h3>First-Year Average</h3>
-          <p>Marks consistently in the high 70s and low 80s, all achieved without funding.</p>
+          <h3>University Average</h3>
+          <p>Marks in the high 70s and low 80s, achieved without funding.</p>
+        </article>
+        <article class="card reveal">
+          <div class="big">80%+</div>
+          <h3>Java Programming</h3>
+          <p>Strong performance in Java, one of my favourite subjects.</p>
         </article>
         <article class="card reveal">
           <div class="big">2</div>
           <h3>Class Representative</h3>
-          <p>Elected Class Representative for Principles of Programming A and for Life Skills.</p>
+          <p>Elected Class Representative for Principles of Programming A and Life Skills.</p>
         </article>
         <article class="card reveal">
           <div class="big">AWS</div>
@@ -117,28 +222,26 @@
         <article class="card reveal">
           <div class="big">MMM</div>
           <h3>Founder, Missing Middle Movement</h3>
-          <p>I founded a student representative body that supports students who earn too much to qualify for funding, yet too little to afford fees. I am one of those students.</p>
+          <p>A student representative body that supports students who earn too much to qualify for funding, yet too little to afford fees. I am one of those students.</p>
         </article>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <h2 class="split reveal-letters">Skills</h2>
-      <div class="card reveal">
-        <div class="skill"><span>Microsoft Word</span><div class="bar"><i style="--w:95%"></i></div></div>
-        <div class="skill"><span>Microsoft Excel</span><div class="bar"><i style="--w:95%"></i></div></div>
-        <div class="skill"><span>Microsoft PowerPoint</span><div class="bar"><i style="--w:95%"></i></div></div>
-        <div class="skill"><span>Java</span><div class="bar"><i style="--w:80%"></i></div></div>
-        <div class="skill"><span>Leadership</span><div class="bar"><i style="--w:85%"></i></div></div>
-        <p class="note">Bars are a visual guide to my strengths, not exam marks.</p>
       </div>
     </section>
 
     <!-- GOALS -->
     <section id="goals" class="section">
-      <h2 class="split reveal-letters">Goals</h2>
-      <div class="grid">
+      <h2 class="split reveal-letters">Career Goals</h2>
+      <div class="card reveal">
+        <p>My long-term goal is to become a <strong>Systems Analyst</strong>: someone who understands business problems, analyses existing systems and recommends or builds effective technology solutions.</p>
+        <div class="chips">
+          <span class="chip">Systems analysis and design</span>
+          <span class="chip">Information systems</span>
+          <span class="chip">Software development</span>
+          <span class="chip">Business process improvement</span>
+          <span class="chip">Database systems</span>
+          <span class="chip">Web technologies</span>
+        </div>
+      </div>
+      <div class="grid goals-grid">
         <article class="card reveal">
           <h3>Finish in 4 Years</h3>
           <p>Complete my diploma in record time.</p>
@@ -154,12 +257,35 @@
       </div>
     </section>
 
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="split reveal-letters">Contact</h2>
+      <div class="card reveal">
+        <p>Open to bursary opportunities, collaborations and conversations about technology.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:dionmaoto@gmail.com">dionmaoto@gmail.com</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+27662473934">066 247 3934</a></li>
+          <li><strong>Location:</strong> Polokwane, Limpopo, South Africa</li>
+        </ul>
+
+        <div class="socials">
+          <a class="btn primary" href="mailto:dionmaoto@gmail.com">Email me</a>
+          <a class="btn" href="https://wa.me/27662473934" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" href="https://github.com/dionmaoto-sudo" target="_blank" rel="noopener">GitHub</a>
+
+          <!-- TO ADD MORE SOCIALS: remove the "<!--" and "-->" around a line and put your real link in -->
+          <!-- <a class="btn" href="https://www.linkedin.com/in/YOUR-NAME" target="_blank" rel="noopener">LinkedIn</a> -->
+          <!-- <a class="btn" href="https://www.instagram.com/YOUR-HANDLE" target="_blank" rel="noopener">Instagram</a> -->
+          <!-- <a class="btn" href="https://x.com/YOUR-HANDLE" target="_blank" rel="noopener">X</a> -->
+          <!-- <a class="btn" href="https://www.tiktok.com/@YOUR-HANDLE" target="_blank" rel="noopener">TikTok</a> -->
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer">
-    <h2 class="split reveal-letters">Let's Connect</h2>
-    <p>Email and social links coming soon.</p>
-    <p class="copy">&copy; <span id="year">2026</span> Bokang Maoto</p>
+    <p>&copy; <span id="year">2026</span> Bokang Dion Maoto</p>
   </footer>
 
   <script src="script.js"></script>
